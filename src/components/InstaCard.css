@@ -1,0 +1,26 @@
+.comment-box {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.comment-box input {
+  flex: 1;
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.comment-box button {
+  padding: 5px 10px;
+  border: none;
+  background: #ff5a5f;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.comments {
+  margin-top: 8px;
+  font-size: 12px;
+}
